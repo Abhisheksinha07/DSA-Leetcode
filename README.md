@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0088-merge-sorted-array) |
+| [0162-find-peak-element](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0189-rotate-array) |
 | [0219-contains-duplicate-ii](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0283-move-zeroes) |
@@ -137,5 +138,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0162-find-peak-element) |
 | [0704-binary-search](https://github.com/Abhisheksinha07/DSA-Leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
