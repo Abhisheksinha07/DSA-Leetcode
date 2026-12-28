@@ -51,20 +51,40 @@ class Solution {
 
 
 
-      int max = Integer.MIN_VALUE;
-      int maxidx =0;
+    //   int max = Integer.MIN_VALUE;
+    //   int maxidx =0;
 
-      for(int i =0; i<nums.length; i++){
+    //   for(int i =0; i<nums.length; i++){
 
-        if(nums[i]>max){
+    //     if(nums[i]>max){
 
-         max = Math.max(max,nums[i]);
-        maxidx = i;
-        }
+    //      max = Math.max(max,nums[i]);
+    //     maxidx = i;
+    //     }
         
-      }
+    //   }
 
-      return maxidx;
+      //return maxidx;
 
+// 
+
+
+
+int low = 0;
+int high = nums.length - 1;
+
+while (low < high) {
+
+    int mid = low + (high - low) / 2;
+
+    if (nums[mid] > nums[mid + 1]) {
+        high = mid;
+    }
+    else {
+        low = mid + 1;
+    }
+}
+
+return low;
     }
 }
